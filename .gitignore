@@ -1,0 +1,7 @@
+.env/
+config.env
+qdrant_db/
+Data/
+__pycache__/
+*.pyc
+.vscode/
